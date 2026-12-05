@@ -1,0 +1,20 @@
+# Dependencias
+node_modules/
+
+# Builds y caches
+dist/
+build/
+.vite/
+coverage/
+
+# Variables de entorno y credenciales
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Logs y temporales del sistema
+npm-debug.log*
+.DS_Store
+Thumbs.db
