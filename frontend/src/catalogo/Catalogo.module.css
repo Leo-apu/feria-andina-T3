@@ -1,0 +1,139 @@
+.catalogo {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.encabezadoSeccion {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  border-bottom: 2px solid var(--color-borde);
+  padding-bottom: 0.75rem;
+}
+
+.titulo {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--color-texto-principal);
+}
+
+.contador {
+  font-size: 0.875rem;
+  color: var(--color-texto-secundario);
+  font-weight: 500;
+}
+
+.grilla {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));
+  gap: 1.5rem;
+}
+
+.itemGrilla {
+  display: flex;
+}
+
+/* Skeletons para Carga */
+.skeletonContenedor {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.cargandoTexto {
+  font-size: 0.9375rem;
+  color: var(--color-texto-secundario);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.skeletonTarjeta {
+  background: var(--color-superficie);
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio-md);
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.skeletonImagen {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  background: linear-gradient(90deg, #ede7de 25%, #f6f2ec 50%, #ede7de 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: var(--radio-sm);
+}
+
+.skeletonLinea {
+  height: 1.25rem;
+  background: linear-gradient(90deg, #ede7de 25%, #f6f2ec 50%, #ede7de 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: var(--radio-sm);
+}
+
+.skeletonLineaCorta {
+  width: 50%;
+  height: 1rem;
+  background: linear-gradient(90deg, #ede7de 25%, #f6f2ec 50%, #ede7de 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: var(--radio-sm);
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+/* Estado de Error */
+.alertaError {
+  background-color: var(--color-alerta-fondo);
+  border: 1px solid #ffcdd2;
+  border-radius: var(--radio-md);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  text-align: center;
+}
+
+.errorTexto {
+  color: var(--color-alerta-texto);
+  font-weight: 600;
+}
+
+.botonReintentar {
+  background-color: var(--color-marca-primario);
+  color: #ffffff;
+  border: none;
+  padding: 0.5rem 1.25rem;
+  border-radius: var(--radio-sm);
+  font-size: 0.875rem;
+  font-weight: 600;
+  transition: background-color var(--transicion-rapida);
+}
+
+.botonReintentar:hover {
+  background-color: var(--color-marca-hover);
+}
+
+/* Estado Vacío */
+.estadoVacio {
+  background-color: var(--color-superficie);
+  border: 1px dashed var(--color-borde-fuerte);
+  border-radius: var(--radio-md);
+  padding: 3rem 1.5rem;
+  text-align: center;
+  color: var(--color-texto-secundario);
+}
